@@ -82,13 +82,5 @@ A clean, responsive single-page portal for browsing and previewing 13 JavaScript
 
 ---
 
-## Deploying to GitHub Pages
-
-1. Push your project to GitHub.
-2. Go to **Settings → Pages** in your repository.
-3. Under **Build and deployment → Source**, select **Deploy from a branch**, choose `main` and `/ (root)`, then click **Save**.
-4. Your portal will be live at `https://<your-username>.github.io/<your-repo-name>/`.
-
----
 
 
