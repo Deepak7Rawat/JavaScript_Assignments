@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leap Year Checker</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg , #667eea , #764ba2);
+            font-family: Arial ,sans-serif;
+        }
+        .main{
+            height:300px;
+            width: 400px;
+            background-color: white;
+            border-radius: 30px;
+            box-shadow: 0 2px 10px 1px rgba(0 , 0 , 0 , 0.3);
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            padding: 18px;
+        }
+        h2{
+            text-align: center;
+            width: 100%;
+            font-size: 25px;
+            font-weight: bolder;
+            margin-top: 40px;
+        }
+        input{
+            height: 45px;
+            width: 80%;
+            padding: 0 15px;
+            border: 2px solid black;
+            border-radius: 12px;
+            font-size: 16px;
+            text-align: center;
+        }
+        button{
+            margin-top: 25px;
+            height: 45px;
+            width: 45%;
+            color: white;
+            background: linear-gradient(135deg , #667eea , #764ba2);
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        button:hover{
+            transform: translateY(-3px);
+            box-shadow: 0 8px 15px rgba(102, 126, 234, 0.4);
+        }
+        #res{
+            margin-top: 20px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <h2>Leap Year Checker </h2><br>
+        <input type="number" name="" id="year" placeholder="Enter a Year">
+        <button onclick="checkleapyear()">Check</button>
+        <div id="res"></div>
+    </div>
+    <script>
+    
+        function checkleapyear(){
+            let y = document.getElementById("year").value
+            let r = document.getElementById("res")
+            if( y ==  ""){
+                r.innerHTML = `<p style=color:red>Please Enter a Year</p>`
+            }else if( y%4 == 0 && y%100!== 0 || y%400==0){
+                r.innerHTML = `<p style=color:green>${y} is a Leap Year</p>`
+            }else {
+                r.innerHTML = `<p style=color:red>${y} is not a Leap Year</p>`
+            }
+        }
+    </script>
+</body>
+</html>
