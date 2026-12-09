@@ -1,6 +1,4 @@
 # JavaScript_Assignments
-A clean, responsive HTML5 &amp; CSS3 portal for browsing 13 JavaScript practice assignments in one unified workspace. Built with zero-JS iframe routing, full-area clickable sidebar navigation, active selection highlights, accessible keyboard focus states, CSS custom properties, and a mobile-friendly layout for instant live previews.
-# JS Assignments
 
 A clean, responsive single-page portal for browsing and previewing 13 JavaScript practice assignments side by side using an embedded `<iframe>` workspace.
 
@@ -95,4 +93,4 @@ A clean, responsive single-page portal for browsing and previewing 13 JavaScript
 
 ## Author
 
-- **<Your Name>** — [@<your-username>](https://github.com/<your-username>)
+- **<Deepak Rawat>** — [@<Deepak7Rawat>](https://github.com/Deepak7Rawat)
