@@ -91,6 +91,4 @@ A clean, responsive single-page portal for browsing and previewing 13 JavaScript
 
 ---
 
-## Author
 
-- **<Deepak Rawat>** — [@<Deepak7Rawat>](https://github.com/Deepak7Rawat)
