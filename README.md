@@ -81,6 +81,16 @@ A clean, responsive single-page portal for browsing and previewing 13 JavaScript
      *(or use the **Live Server** extension in VS Code).*
 
 ---
+## Author
 
+**Deepak Rawat**
+
+- GitHub: [@Deepak7Rawat](https://github.com/Deepak7Rawat)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Deepak7Rawat-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Deepak7Rawat)
+
+---
+
+If you found this repository helpful, feel free to star the repo or explore my other projects on [GitHub](https://github.com/Deepak7Rawat).
 
 
