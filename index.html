@@ -148,15 +148,57 @@ h1 {
         min-height: 75dvh;
     }
 }
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 0 2px;
+}
+.current-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    font-weight: 500;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+.current-badge::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #22c55e;
+}
+.current-badge strong {
+    color: var(--text);
+    font-weight: 600;
+    text-transform: capitalize;
+}
+.button a.active {
+    background-color: var(--accent);
+    color: #ffffff;
+    font-weight: 600;
+}
         
     </style>
 </head>
 <body>
+    <header class="top-bar">
     <h1>JS Assignments</h1>
+    <div class="current-badge">
+        Viewing: <strong id="current-assignment">Assignment_1</strong>
+    </div>
+</header>
     <div class="box">
         <div class="side-bar">
-            <div class="button">
-                <a href="Assignments/Ass1.html" target="spiderman">Assignment_1</a>
+            <div class="button"><a href="Assignments/Ass1.html" target="spiderman">Assignment_1</a>
             </div>
             <div class="button"><a href="Assignments/Ass2.html" target="spiderman">Assignment_2</a>
             </div>
@@ -184,9 +226,31 @@ h1 {
             </div>
         </div>
         <div class="main-frame">
-            <iframe src="" frameborder="0" height="100%" width="100%"name="spiderman"></iframe>
+        <iframe src="Assignments/Ass1.html" frameborder="0" height="100%" width="100%" name="spiderman" id="preview-frame"></iframe>
         </div>
     </div>
-    
+    <script>
+    const links = document.querySelectorAll('.side-bar a');
+    const currentLabel = document.getElementById('current-assignment');
+    const frame = document.getElementById('preview-frame');
+
+    function setActiveAssignment(activeLink) {
+        links.forEach(link => link.classList.remove('active'));
+        if (activeLink) {
+            activeLink.classList.add('active');
+            currentLabel.textContent = activeLink.textContent.trim();
+        }
+    }
+
+    const initialSrc = frame.getAttribute('src');
+    const defaultLink = Array.from(links).find(
+        link => link.getAttribute('href') === initialSrc
+    ) || links[0];
+    setActiveAssignment(defaultLink);
+
+    links.forEach(link => {
+        link.addEventListener('click', () => setActiveAssignment(link));
+    });
+</script>
 </body>
 </html>
